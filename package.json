@@ -1,0 +1,16 @@
+{
+  "name": "weatherapp",
+  "version": "1.0.0",
+  "description": "A simple Bun weather CLI",
+  "type": "module",
+  "module": "index.ts",
+  "bin": {
+    "weatherapp": "index.ts"
+  },
+  "scripts": {
+    "dev": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
